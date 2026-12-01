@@ -101,52 +101,64 @@ batch6,we,wir,"We,win,the,game.",Wir gewinnen das Spiel.
 batch6,us,uns,"Come,with,us.",Komm mit uns.
 batch6,they,sie (Mehrzahl),"They,play,football.",Sie spielen Fußball.
 batch6,them,"ihnen, sie (Mehrzahl)","Watch,them,closely.",Beobachte sie genau.
-batch7,my,mein(e),"That,is,my,bike.",Das ist mein Fahrrad.
-batch7,mine,meins,"The,red,bike,is,mine.",Das rote Fahrrad ist meins.
-batch7,your,dein(e); euer/eure,"Where,is,your,bag?",Wo ist deine Tasche?
-batch7,yours,deins; eures,"Is,this,pencil,yours?",Ist dieser Bleistift deins?
-batch7,his,sein(e); seins,"His,dog,is,very,big.",Sein Hund ist sehr groß.
-batch7,her,ihr(e) (weiblich),"Her,coat,is,red.",Ihr Mantel ist rot.
-batch7,hers,ihrs (weiblich),"The,red,coat,is,hers.",Der rote Mantel ist ihrs.
-batch7,its,sein(e) (Tier/Ding),"The,cat,eats,its,food.",Die Katze frisst ihr Futter.
-batch7,our,unser(e),"Our,house,is,small.",Unser Haus ist klein.
-batch7,ours,unsers,"That,small,house,is,ours.",Das kleine Haus ist unsers.
-batch7,their,ihr(e) (Mehrzahl),"Their,car,is,blue.",Ihr Auto ist blau.
-batch7,theirs,ihrs (Mehrzahl),"The,blue,car,is,theirs.",Das blaue Auto ist ihrs.
-batch8,one,eins,"I,have,one,sister.",Ich habe eine Schwester.
-batch8,two,zwei,"We,have,two,cats.",Wir haben zwei Katzen.
-batch8,three,drei,"Three,birds,are,in,the,tree.",Drei Vögel sind im Baum.
-batch8,four,vier,"A,dog,has,four,legs.",Ein Hund hat vier Beine.
-batch8,five,fünf,"Give,me,five!",Gib mir fünf!
-batch8,six,sechs,"I,get,up,at,six.",Ich stehe um sechs auf.
-batch8,seven,sieben,"A,week,has,seven,days.",Eine Woche hat sieben Tage.
-batch8,eight,acht,"School,starts,at,eight.",Die Schule fängt um acht an.
-batch8,nine,neun,"The,train,leaves,at,nine.",Der Zug fährt um neun ab.
-batch8,ten,zehn,"Count,to,ten.",Zähle bis zehn.
-batch8,eleven,elf,"The,team,has,eleven,players.",Die Mannschaft hat elf Spieler.
-batch8,twelve,zwölf,"There,are,twelve,months.",Es gibt zwölf Monate.
-batch8,thirteen,dreizehn,"My,brother,is,thirteen.",Mein Bruder ist dreizehn.
-batch8,fourteen,vierzehn,"She,is,fourteen,years,old.",Sie ist vierzehn Jahre alt.
-batch8,fifteen,fünfzehn,"Wait,fifteen,minutes.",Warte fünfzehn Minuten.
-batch8,sixteen,sechzehn,"He,is,sixteen,now.",Er ist jetzt sechzehn.
-batch8,seventeen,siebzehn,"The,book,costs,seventeen,euros.",Das Buch kostet siebzehn Euro.
-batch8,eighteen,achtzehn,"You,can,drive,at,eighteen.",Mit achtzehn darfst du Auto fahren.
-batch8,nineteen,neunzehn,"There,are,nineteen,children.",Es sind neunzehn Kinder da.
-batch9,twenty,zwanzig,"Twenty,kids,are,in,my,class.",Zwanzig Kinder sind in meiner Klasse.
-batch9,thirty,dreißig,"There,are,thirty,days,in,April.",Der April hat dreißig Tage.
-batch9,forty,vierzig,"My,dad,is,forty.",Mein Papa ist vierzig.
-batch9,fifty,fünfzig,"It,costs,fifty,cents.",Es kostet fünfzig Cent.
-batch9,sixty,sechzig,"One,hour,has,sixty,minutes.",Eine Stunde hat sechzig Minuten.
-batch9,seventy,siebzig,"My,grandma,is,seventy.",Meine Oma ist siebzig.
-batch9,eighty,achtzig,"He,drives,eighty,kilometres.",Er fährt achtzig Kilometer.
-batch9,ninety,neunzig,"Ninety,people,are,here.",Neunzig Leute sind hier.
-batch9,hundred,hundert,"One,hundred,years.",Einhundert Jahre.
-batch9,thousand,tausend,"A,thousand,thanks!",Tausend Dank!
-batch9,first,erste(r/s),"This,is,my,first,day.",Das ist mein erster Tag.
-batch9,second,zweite(r/s),"We,live,on,the,second,floor.",Wir wohnen im zweiten Stock.
-batch9,third,dritte(r/s),"She,is,in,the,third,row.",Sie sitzt in der dritten Reihe.
-batch9,fifth,fünfte(r/s),"Today,is,the,fifth,of,May.",Heute ist der fünfte Mai.
-batch9,eighth,achte(r/s),"He,finished,in,eighth,place.",Er wurde Achter.
-batch9,ninth,neunte(r/s),"The,ninth,month,is,September.",Der neunte Monat ist September.
-batch9,twelfth,zwölfte(r/s),"The,twelfth,of,June.",Der zwölfte Juni.
-batch9,twentieth,zwanzigste(r/s),"It,is,her,twentieth,birthday.",Es ist ihr zwanzigster Geburtstag.
+Personalpronomen,I,ich,"I,like,dogs.",Ich mag Hunde.
+Personalpronomen,me,"mir, mich","Give,it,to,me.",Gib es mir.
+Personalpronomen,you,"du; dir, dich","I,see,you.",Ich sehe dich.
+Personalpronomen,he,er,"He,runs,fast.",Er läuft schnell.
+Personalpronomen,him,"ihm, ihn","Please,help,him.",Bitte hilf ihm.
+Personalpronomen,she,sie,"She,reads,a,book.",Sie liest ein Buch.
+Personalpronomen,her,"ihr, sie","Ask,her,now.",Frag sie jetzt.
+Personalpronomen,it,"es; ihm","It,is,cold,today.",Es ist heute kalt.
+Personalpronomen,we,wir,"We,win,the,game.",Wir gewinnen das Spiel.
+Personalpronomen,us,uns,"Come,with,us.",Komm mit uns.
+Personalpronomen,they,"sie (Mehrzahl)","They,play,football.",Sie spielen Fußball.
+Personalpronomen,them,"ihnen, sie (Mehrzahl)","Watch,them,closely.",Beobachte sie genau.
+Possessivpronomen,my,mein(e),"That,is,my,bike.",Das ist mein Fahrrad.
+Possessivpronomen,mine,meins,"The,red,bike,is,mine.",Das rote Fahrrad ist meins.
+Possessivpronomen,your,"dein(e); euer/eure","Where,is,your,bag?",Wo ist deine Tasche?
+Possessivpronomen,yours,"deins; eures","Is,this,pencil,yours?",Ist dieser Bleistift deins?
+Possessivpronomen,his,"sein(e); seins","His,dog,is,very,big.",Sein Hund ist sehr groß.
+Possessivpronomen,her,"ihr(e) (weiblich)","Her,coat,is,red.",Ihr Mantel ist rot.
+Possessivpronomen,hers,"ihrs (weiblich)","The,red,coat,is,hers.",Der rote Mantel ist ihrs.
+Possessivpronomen,its,"sein(e) (Tier/Ding)","The,cat,eats,its,food.",Die Katze frisst ihr Futter.
+Possessivpronomen,our,unser(e),"Our,house,is,small.",Unser Haus ist klein.
+Possessivpronomen,ours,unsers,"That,small,house,is,ours.",Das kleine Haus ist unsers.
+Possessivpronomen,their,"ihr(e) (Mehrzahl)","Their,car,is,blue.",Ihr Auto ist blau.
+Possessivpronomen,theirs,"ihrs (Mehrzahl)","The,blue,car,is,theirs.",Das blaue Auto ist ihrs.
+Numerale,one,eins,"I,have,one,sister.",Ich habe eine Schwester.
+Numerale,two,zwei,"We,have,two,cats.",Wir haben zwei Katzen.
+Numerale,three,drei,"Three,birds,are,in,the,tree.",Drei Vögel sind im Baum.
+Numerale,four,vier,"A,dog,has,four,legs.",Ein Hund hat vier Beine.
+Numerale,five,fünf,"Give,me,five!",Gib mir fünf!
+Numerale,six,sechs,"I,get,up,at,six.",Ich stehe um sechs auf.
+Numerale,seven,sieben,"A,week,has,seven,days.",Eine Woche hat sieben Tage.
+Numerale,eight,acht,"School,starts,at,eight.",Die Schule fängt um acht an.
+Numerale,nine,neun,"The,train,leaves,at,nine.",Der Zug fährt um neun ab.
+Numerale,ten,zehn,"Count,to,ten.",Zähle bis zehn.
+Numerale,eleven,elf,"The,team,has,eleven,players.",Die Mannschaft hat elf Spieler.
+Numerale,twelve,zwölf,"There,are,twelve,months.",Es gibt zwölf Monate.
+Numerale,thirteen,dreizehn,"My,brother,is,thirteen.",Mein Bruder ist dreizehn.
+Numerale,fourteen,vierzehn,"She,is,fourteen,years,old.",Sie ist vierzehn Jahre alt.
+Numerale,fifteen,fünfzehn,"Wait,fifteen,minutes.",Warte fünfzehn Minuten.
+Numerale,sixteen,sechzehn,"He,is,sixteen,now.",Er ist jetzt sechzehn.
+Numerale,seventeen,siebzehn,"The,book,costs,seventeen,euros.",Das Buch kostet siebzehn Euro.
+Numerale,eighteen,achtzehn,"You,can,drive,at,eighteen.",Mit achtzehn darfst du Auto fahren.
+Numerale,nineteen,neunzehn,"There,are,nineteen,children.",Es sind neunzehn Kinder da.
+Numerale,twenty,zwanzig,"Twenty,kids,are,in,my,class.",Zwanzig Kinder sind in meiner Klasse.
+Numerale,thirty,dreißig,"There,are,thirty,days,in,April.",Der April hat dreißig Tage.
+Numerale,forty,vierzig,"My,dad,is,forty.",Mein Papa ist vierzig.
+Numerale,fifty,fünfzig,"It,costs,fifty,cents.",Es kostet fünfzig Cent.
+Numerale,sixty,sechzig,"One,hour,has,sixty,minutes.",Eine Stunde hat sechzig Minuten.
+Numerale,seventy,siebzig,"My,grandma,is,seventy.",Meine Oma ist siebzig.
+Numerale,eighty,achtzig,"He,drives,eighty,kilometres.",Er fährt achtzig Kilometer.
+Numerale,ninety,neunzig,"Ninety,people,are,here.",Neunzig Leute sind hier.
+Numerale,hundred,hundert,"One,hundred,years.",Einhundert Jahre.
+Numerale,thousand,tausend,"A,thousand,thanks!",Tausend Dank!
+Numerale,first,erste(r/s),"This,is,my,first,day.",Das ist mein erster Tag.
+Numerale,second,zweite(r/s),"We,live,on,the,second,floor.",Wir wohnen im zweiten Stock.
+Numerale,third,dritte(r/s),"She,is,in,the,third,row.",Sie sitzt in der dritten Reihe.
+Numerale,fifth,fünfte(r/s),"Today,is,the,fifth,of,May.",Heute ist der fünfte Mai.
+Numerale,eighth,achte(r/s),"He,finished,in,eighth,place.",Er wurde Achter.
+Numerale,ninth,neunte(r/s),"The,ninth,month,is,September.",Der neunte Monat ist September.
+Numerale,twelfth,zwölfte(r/s),"The,twelfth,of,June.",Der zwölfte Juni.
+Numerale,twentieth,zwanzigste(r/s),"It,is,her,twentieth,birthday.",Es ist ihr zwanzigster Geburtstag.

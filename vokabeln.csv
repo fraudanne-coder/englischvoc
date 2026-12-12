@@ -162,3 +162,44 @@ Numerale,eighth,achte(r/s),"He,finished,in,eighth,place.",Er wurde Achter.
 Numerale,ninth,neunte(r/s),"The,ninth,month,is,September.",Der neunte Monat ist September.
 Numerale,twelfth,zwölfte(r/s),"The,twelfth,of,June.",Der zwölfte Juni.
 Numerale,twentieth,zwanzigste(r/s),"It,is,her,twentieth,birthday.",Es ist ihr zwanzigster Geburtstag.
+batch,en,de,sentenceCorrect,sentenceTranslation
+A,star,der Stern,"The,sky,is,full,of,stars.",Der Himmel ist voller Sterne.
+A,sign,"das Zeichen; das (Straßen-/Verkehrs)schild","Look,at,the,sign.",Schau auf das Schild.
+A,horoscope,das Horoskop,"Do,you,read,your,horoscope?",Liest du dein Horoskop?
+A,next,"nächste(r, s)","Next,stop:,Buckingham,Palace.",Nächster Halt: Buckingham Palace.
+A,to believe (in),glauben (an),"Do,you,believe,in,horoscopes?",Glaubst du an Horoskope?
+A,to trust,vertrauen,"Trust,me!",Vertrau mir!
+B,stupid,"dumm, blöd","That,was,a,stupid,idea.",Das war eine blöde Idee.
+B,lucky,"glücklich; Glück bringend; hier: Glücks-","What's,your,lucky,number?,Six.",Was ist deine Glückszahl? - Sechs.
+B,magazine,"die Zeitschrift, das Magazin","I,like,reading,magazines.",Ich lese gerne Zeitschriften.
+B,will,werden,"I,will,be,a,teacher.",Ich werde Lehrer/in sein.
+B,to happen,"geschehen, passieren","Something,wonderful,will,happen,this,month.",Etwas Wunderbares wird diesen Monat passieren.
+B,won't,nicht werden,"I,won't,have,four,kids.",Ich werde keine vier Kinder haben.
+C,just,"gleich; nur; einfach","It's,just,a,joke.",Es ist nur ein Witz.
+C,to worry,sich Sorgen machen,"Don't,worry!",Mach dir keine Sorgen!
+C,future,die Zukunft,"Do,you,often,worry,about,your,future?",Machst du dir oft Sorgen um deine Zukunft?
+C,heart,das Herz,"Listen,to,your,heart.",Hör auf dein Herz.
+C,to get,"erhalten, bekommen","I'll,get,a,good,job.",Ich werde einen guten Job bekommen.
+C,vet (= veterinarian),der/die Tierarzt/-ärztin,"I,go,to,the,vet,with,my,pet.",Ich gehe mit meinem Haustier zum Tierarzt.
+D,to marry,heiraten,"Will,you,marry,me?",Willst du mich heiraten?
+D,to take care of,sich kümmern um,"A,vet,takes,care,of,ill,animals.",Ein Tierarzt kümmert sich um kranke Tiere.
+D,ill,krank,"My,cat,is,ill.",Meine Katze ist krank.
+D,driver,der/die Fahrer/in,"The,bus,driver,is,friendly.",Der Busfahrer ist freundlich.
+D,bricklayer,der/die Maurer/in,"The,bricklayer,builds,a,wall.",Der Maurer baut eine Mauer.
+D,shop assistant,der/die Verkäufer/in,"Ask,the,shop,assistant,for,help.",Frag den Verkäufer um Hilfe.
+E,police officer,der/die Polizeibeamte/-beamtin,"The,police,officer,helps,us.",Der Polizist hilft uns.
+E,hairdresser,der/die Friseur/in,"I,go,to,the,hairdresser,today.",Ich gehe heute zum Friseur.
+E,video game designer,der/die Videospielentwickler/in,"He,is,a,video,game,designer.",Er ist Videospielentwickler.
+E,mechanic,der/die Mechaniker/in,"The,mechanic,repairs,the,car.",Der Mechaniker repariert das Auto.
+E,nurse,"die (Kranken)schwester, der (Kranken)pfleger","I,will,be,a,nurse,when,I,grow,up.",Ich werde Krankenpfleger/in wenn ich erwachsen bin.
+E,to design,entwerfen,"I,want,to,design,computer,games.",Ich möchte Computerspiele entwerfen.
+F,to build,bauen,"My,mum,can,build,a,house.",Meine Mama kann ein Haus bauen.
+F,to drive,fahren,"Can,you,drive,a,car?",Kannst du Auto fahren?
+F,to sell,verkaufen,"I,tried,to,sell,my,bike.",Ich habe versucht mein Fahrrad zu verkaufen.
+F,to cut,schneiden,"Cut,the,paper,please.",Schneide bitte das Papier.
+F,to repair,reparieren,"Dad,can,repair,my,bike.",Papa kann mein Fahrrad reparieren.
+G,to grow up,erwachsen sein/werden,"What,do,you,want,to,be,when,you,grow,up?",Was möchtest du werden wenn du erwachsen bist?
+G,perhaps,vielleicht,"Perhaps,it,will,rain,tomorrow.",Vielleicht wird es morgen regnen.
+G,to try,"versuchen, (aus)probieren","Try,again!",Versuch es noch einmal!
+G,as,als,"She,works,as,a,doctor.",Sie arbeitet als Ärztin.
+G,if,"wenn, falls","If,you're,lucky,you,can,see,a,rainbow.",Wenn du Glück hast kannst du einen Regenbogen sehen.
